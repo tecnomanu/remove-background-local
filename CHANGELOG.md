@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.0](https://github.com/tecnomanu/remove-background-local/compare/v1.15.2...v1.16.0) (2026-06-22)
+
+
+### Features
+
+* **server:** evict cached model sessions to keep RAM bounded ([#6](https://github.com/tecnomanu/remove-background-local/issues/6)) ([7751ffe](https://github.com/tecnomanu/remove-background-local/commit/7751ffe3b7e23388c250ee16f187a501e729bf79))
+
 ## [1.15.2](https://github.com/tecnomanu/remove-background-local/compare/v1.15.1...v1.15.2) (2026-06-10)
 
 
