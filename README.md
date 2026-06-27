@@ -11,6 +11,12 @@
 </p>
 
 ![Remove Background in Local](docs/screenshot.webp)
+<p align="center">
+  <a href="https://github.com/barnione/Remove.Simply">
+    <img src="https://github.com/user-attachments/assets/f91a9dd6-97e4-482f-ac52-64b1605f0bba" alt="Original rm background project" width="100%" />
+  </a>
+</p>
+
 
 A fast, private background-removal tool that runs entirely on your own machine.
 
